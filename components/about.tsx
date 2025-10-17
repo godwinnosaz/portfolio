@@ -7,17 +7,17 @@ export default function About() {
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div>
             <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-              I'm a detail-oriented and experienced Full Stack Developer with 2+ years of expertise in web and mobile
-              application development, API integration, and software optimization.
+              I’m a passionate Full Stack Developer dedicated to building clean, scalable, and user-focused digital experiences. My expertise spans Web, Android, iOS, Desktop, and SaaS platforms, with strong skills in AI tools, debugging, cybersecurity, and algorithms.
+
             </p>
             <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-              Adept at improving system performance, enhancing user experience, and driving project success through
-              innovative solutions. Proven track record of working with PHP, React, Python, and other OOP languages to
-              deliver high-quality, scalable software.
+              I enjoy transforming complex problems into elegant solutions through innovative design and efficient code. Whether collaborating in a team or working independently, I prioritize performance, security, and user satisfaction.
+
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Passionate about continuous learning and staying up-to-date with the latest technologies. Strong
-              leadership background with a focus on team collaboration and innovation.
+
+             Always eager to learn, build, and grow — one project at a time.
+              
             </p>
           </div>
 
@@ -30,7 +30,7 @@ export default function About() {
 
             <div className="p-6 bg-background rounded-lg border border-border hover:border-accent transition-colors">
               <h3 className="text-xl font-semibold mb-2 text-accent">Experience</h3>
-              <p className="text-muted-foreground">2+ Years in Full Stack Development</p>
+              <p className="text-muted-foreground">3+ Years in Full Stack Development</p>
               <p className="text-sm text-muted-foreground">Web, Mobile & Desktop Applications</p>
             </div>
 
